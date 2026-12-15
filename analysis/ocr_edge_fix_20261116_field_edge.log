@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 16 14:49:39 2026
+# Process ID: 15004
+# Current directory: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/edge_sim
+# Command line: xsim.exe -log ../field_edge.log -mode tcl -source {xsim.dir/field_edge/xsim_script.tcl}
+# Log file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/edge_sim/../field_edge.log
+# Journal file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/edge_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/field_edge/xsim_script.tcl
+# xsim {field_edge} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS shadow guard, weak arc links, strong seeds and missing metadata fallback
+$finish called at time : 980 ns : File "C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/field_edge_tb.sv" Line 27
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 16 14:49:44 2026...

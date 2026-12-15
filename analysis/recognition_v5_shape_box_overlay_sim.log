@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Nov  1 19:20:52 2026
+# Process ID: 580
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/recognition_v5_shape_box_overlay_sim.log -mode tcl -source {xsim.dir/recognition_v5_shape_box_overlay/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/recognition_v5_shape_box_overlay_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/recognition_v5_shape_box_overlay/xsim_script.tcl
+# xsim {recognition_v5_shape_box_overlay} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS HDMI shape boxes: 43200 exact pixels, 472 green/172 yellow; centered split coordinates, original-only overlay, full view, disabled passthrough, atomic metadata, 2-clock aligned RGB/sync
+$finish called at time : 668240 ns : File "C:/Users/27047/Desktop/ED/tb/tb_shape_box_overlay.v" Line 40
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 19:20:58 2026...

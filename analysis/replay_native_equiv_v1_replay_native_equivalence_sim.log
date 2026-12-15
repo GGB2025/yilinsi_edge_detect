@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 19:35:56 2026
+# Process ID: 3084
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/replay_native_equiv_v1_replay_native_equivalence_sim.log -mode tcl -source {xsim.dir/replay_native_equiv_v1_replay_native_equivalence/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/replay_native_equiv_v1_replay_native_equivalence_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/replay_native_equiv_v1_replay_native_equivalence/xsim_script.tcl
+# xsim {replay_native_equiv_v1_replay_native_equivalence} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS sealed previous RTL equivalence:52830 samples with pixel/row gaps, native ink identical and geometry identical in both strict/soft replay modes
+$finish called at time : 528470 ns : File "C:/Users/27047/Desktop/ED/tb/tb_replay_native_equivalence.v" Line 28
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 19:36:05 2026...

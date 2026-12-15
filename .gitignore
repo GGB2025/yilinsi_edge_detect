@@ -1,0 +1,30 @@
+# Efinity build outputs and working directories
+/outflow_*/
+/work_*/
+
+# Local tool/build artifacts
+*.vdb
+*.vdb.*
+*.netlist
+*.prevpr.v
+*.prevpr.vdb
+*.map.v
+*.place
+*.route
+*.pt
+*.lbf
+*.clstdb
+*.clstmap
+*.dsgnlib
+*.interface.csv
+*.interface.io
+*.pinout.csv
+*.pinout.rpt
+*.timing.rpt
+*.troutingtraces
+
+# Python cache / OS files
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

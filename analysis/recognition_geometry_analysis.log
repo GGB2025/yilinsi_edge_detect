@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/shape/edge_shape_detector.v" into library recognition_geometry
+INFO: [VRFC 10-311] analyzing module edge_shape_detector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_shared_shapes.v" into library recognition_geometry
+INFO: [VRFC 10-311] analyzing module tb_shared_shapes

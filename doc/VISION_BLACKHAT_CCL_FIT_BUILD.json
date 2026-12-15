@@ -1,0 +1,53 @@
+{
+  "build_directory": "outflow_blackhat_ccl_fit_seed5",
+  "synthesis_directory": "outflow_blackhat_ccl_fit_v2",
+  "seed": 5,
+  "placer_effort_level": 2,
+  "max_threads": 8,
+  "synthesized_netlist_sha256": "C486097A2F7B11D40DB74BED106FF14AC2F1E6BAA8CDE1B4EC9F843A800E4D65",
+  "timing": {
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.818
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.92
+      ]
+    ],
+    "hold_min_ns": 0.015,
+    "timing_report_sha256": "0050C54FFA7A14A47EB5A8863AB5D97F74B48A6079BC5600DA7AC5575AF4AB03",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      60593,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      51,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_blackhat_ccl_fit_20261113.bit",
+      "sha256": "681C7921B796E877E030CE40668CE7F11E907C431BB1F2102DE6D83C11530631",
+      "bytes": 3181677
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_blackhat_ccl_fit_20261113.hex",
+      "sha256": "2EC661030EFFCA3F071A991D5638839581518916A516A3A119D0A23346F6479A",
+      "bytes": 3181737
+    }
+  }
+}

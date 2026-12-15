@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Nov  1 19:08:26 2026
+# Process ID: 12176
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/recognition_v3_motion_hold_banks_default_sim.log -mode tcl -source {xsim.dir/recognition_v3_motion_hold_banks/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/recognition_v3_motion_hold_banks_default_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/recognition_v3_motion_hold_banks/xsim_script.tcl
+# xsim {recognition_v3_motion_hold_banks} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS native OCR freeze/refresh/release and motion previous-frame read lease: 48 concurrent camera commits, no frozen/reference overwrite, snapshots and recording untouched
+$finish called at time : 5010 ns : File "C:/Users/27047/Desktop/ED/tb/tb_motion_hold_banks.v" Line 40
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 19:08:32 2026...

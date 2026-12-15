@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 16:37:43 2026
+# Process ID: 29892
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/ink_final_v1_photo_annotations_sim.log -mode tcl -source {xsim.dir/ink_final_v1_photo_annotations/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/ink_final_v1_photo_annotations_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/ink_final_v1_photo_annotations/xsim_script.tcl
+# xsim {ink_final_v1_photo_annotations} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS HDMI annotations: calibrated circle R025.0mm, rectangle L050.0/W025.0mm, NUM01234567 ordering, serial BCD packet, adjacent clamped labels, 231273 unchanged two-stage sync samples
+$finish called at time : 2312780 ns : File "C:/Users/27047/Desktop/ED/tb/tb_photo_annotations.v" Line 39
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 16:37:51 2026...

@@ -1,0 +1,94 @@
+{
+  "source_changes": [
+    "rtl/ocr/digit_component_features.v"
+  ],
+  "tests": [
+    "field_digit_rules",
+    "extended_235",
+    "digit_multi_raster"
+  ],
+  "regression": {
+    "target_digits": {
+      "samples": 251,
+      "original_correct": 194,
+      "updated_correct": 228
+    },
+    "display_photo_crops": {
+      "samples": 48,
+      "original_correct": 34,
+      "updated_correct": 44
+    },
+    "other_digits": {
+      "samples": 494,
+      "original_correct": 454,
+      "updated_correct": 454
+    },
+    "by_digit": {
+      "2": {
+        "samples": 87,
+        "original_correct": 60,
+        "updated_correct": 78
+      },
+      "3": {
+        "samples": 98,
+        "original_correct": 92,
+        "updated_correct": 93
+      },
+      "5": {
+        "samples": 66,
+        "original_correct": 42,
+        "updated_correct": 57
+      }
+    },
+    "within_235_confusions": {
+      "original": 38,
+      "updated": 4
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_digit_235_20261120",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.896
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.999
+      ]
+    ],
+    "hold_min_ns": 0.02,
+    "timing_report_sha256": "06252A00804520D2EE728BD115D870EABE212167F7498F14B56667ABABD2BA72",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      59312,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      54,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_digit_235_20261120.bit",
+      "sha256": "4995358A1673CF9ED93B4500C443290D0116C610D6D042B644844A09570CE402",
+      "bytes": 3130485
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_digit_235_20261120.hex",
+      "sha256": "E19AEFD4BC6B7F7C57A98FB2184AD6117C369F36DE98A9378B806D9816F89CA8",
+      "bytes": 3130545
+    }
+  }
+}

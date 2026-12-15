@@ -1,0 +1,113 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/rgb2gray.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module rgb2gray
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/line_buffer_3x3.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module line_buffer_3x3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/canny_edge.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module regional_canny_threshold
+INFO: [VRFC 10-311] analyzing module smooth_regional_threshold
+INFO: [VRFC 10-311] analyzing module tile12_threshold
+INFO: [VRFC 10-311] analyzing module gaussian3_stream
+INFO: [VRFC 10-311] analyzing module canny_direction_nms
+INFO: [VRFC 10-311] analyzing module median9
+INFO: [VRFC 10-311] analyzing module canny_thin_window
+INFO: [VRFC 10-311] analyzing module component8_filter
+INFO: [VRFC 10-311] analyzing module canny_pipeline
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/demo_edge_video.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module shape_foreground_pipeline
+INFO: [VRFC 10-311] analyzing module shape_background_level
+INFO: [VRFC 10-311] analyzing module video_event_delay
+INFO: [VRFC 10-311] analyzing module binary_morph3
+INFO: [VRFC 10-311] analyzing module binary_close3
+INFO: [VRFC 10-311] analyzing module selectable_edge_pipeline
+INFO: [VRFC 10-311] analyzing module edge_shared_store
+INFO: [VRFC 10-311] analyzing module regional_edge_video
+INFO: [VRFC 10-311] analyzing module demo_edge_video
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/demo_threshold_osd.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module demo_threshold_osd
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/shape/shape_recognition_cdc.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module edge_shape_detector
+INFO: [VRFC 10-311] analyzing module shape_recognition_cdc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/shape/shape_box_overlay.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module shape_box_overlay
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/ocr/clip_digit_scanner.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module digit_regions
+INFO: [VRFC 10-311] analyzing module digit_features
+INFO: [VRFC 10-311] analyzing module digit_mlp
+INFO: [VRFC 10-311] analyzing module digit_scan_control
+INFO: [VRFC 10-311] analyzing module clip_digit_scanner
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/ocr/ocr_clip_bridge.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module ocr_clip_bridge
+INFO: [VRFC 10-311] analyzing module digit_mailbox
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/key_debounce.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module key_debounce
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/menu/menu_control.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module menu_control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/menu/menu_video.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module shape_measure_mm
+INFO: [VRFC 10-311] analyzing module menu_video
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/simple_dual_port_ram.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module simple_dual_port_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/DC_FIFO.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module DC_FIFO
+INFO: [VRFC 10-311] analyzing module FifoAddrCnt
+INFO: [VRFC 10-311] analyzing module GrayCnt
+INFO: [VRFC 10-311] analyzing module GrayDecode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/ddr_wr_buffer.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module frame_write_commit
+INFO: [VRFC 10-311] analyzing module ddr_wr_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/ddr_buffer.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tile12_stats_writer
+INFO: [VRFC 10-311] analyzing module tile12_query_cache
+INFO: [VRFC 10-311] analyzing module tile12_status_cdc
+INFO: [VRFC 10-311] analyzing module clip_axi_arbiter
+INFO: [VRFC 10-311] analyzing module clip_copy_dma
+INFO: [VRFC 10-311] analyzing module clip_controller
+INFO: [VRFC 10-311] analyzing module frame_tile_statistics
+INFO: [VRFC 10-311] analyzing module replay_bank_manager
+INFO: [VRFC 10-311] analyzing module replay_ddr_reader
+INFO: [VRFC 10-311] analyzing module ddr_buffer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/frame_buffer.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module frame_buffer
+INFO: [VRFC 10-2458] undeclared symbol fifo_rst, assumed default net type wire [C:/Users/27047/Desktop/ED/rtl/frame_buffer/frame_buffer.v:179]
+INFO: [VRFC 10-2458] undeclared symbol test_cnt, assumed default net type wire [C:/Users/27047/Desktop/ED/rtl/frame_buffer/frame_buffer.v:216]
+INFO: [VRFC 10-2458] undeclared symbol wr_fifo_wrfull, assumed default net type wire [C:/Users/27047/Desktop/ED/rtl/frame_buffer/frame_buffer.v:220]
+INFO: [VRFC 10-2458] undeclared symbol tx_almost_full, assumed default net type wire [C:/Users/27047/Desktop/ED/rtl/frame_buffer/frame_buffer.v:301]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/par2ser_128_16_v1.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module par2ser_128_16_v1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/frame_buffer/data_tx.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module data_tx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/edge/frame_tile_statistics.v" into library recognition_addons_v3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_display_hud.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_display_hud
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_motion_hold_banks.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_motion_hold_banks
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_recognition_menu.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_recognition_menu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_motion_single_box.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_motion_single_box
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_digit_lenient.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_digit_lenient
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_native_digits.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_native_digits
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_clip_digits.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_clip_digits
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_motion_raster_chain.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_motion_raster_chain
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_display_raster_chain.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_display_raster_chain
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_aspect_reader.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_aspect_reader
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_clip_canvas.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_clip_canvas
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_ocr_ddr.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_ocr_ddr
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_shared_features.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_shared_features
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_shared_paper_shapes.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_shared_paper_shapes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_shape_box_overlay.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_shape_box_overlay
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_recognition_annotations.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_recognition_annotations
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_recognition_font.v" into library recognition_addons_v3
+INFO: [VRFC 10-311] analyzing module tb_recognition_font

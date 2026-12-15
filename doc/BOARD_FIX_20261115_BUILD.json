@@ -1,0 +1,70 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_board_fix_20261115.bit",
+      "sha256": "6ADCFD7FA040CDCB26F345AD09F0A2608C8E4D57FF67B395FE85D5B51862EC98",
+      "bytes": 3200802
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_board_fix_20261115.hex",
+      "sha256": "A71B301AD593AB8009216C986B4F9AB5F4D7A0C0FEFEA1D87B43720EFA9DB2D4",
+      "bytes": 3200862
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_board_fix_20261115",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.819
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.752
+      ]
+    ],
+    "hold_min_ns": 0.026,
+    "timing_report_sha256": "480AB4D4973B2D157B1BE9DFB3806998E64FEB09393121E5A2C5AD8575BD8AB7",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      60690,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      53,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "source_changes": [
+    {
+      "file": "rtl/shape/edge_shape_detector.v",
+      "change": "Straight sides before circle classification; fix signed fit quotient"
+    },
+    {
+      "file": "rtl/edge/tile12_threshold.v",
+      "change": "Raise Canny rejection floor according to local noise and illumination slope"
+    },
+    {
+      "file": "rtl/ocr/digit_regions.v",
+      "change": "Recover gaps in strokes, suppress isolated native hits, reject clipped components"
+    },
+    {
+      "file": "rtl/ocr/digit_scan_control.v",
+      "change": "Keep valid candidates on overflow; prioritize clean replay frames"
+    },
+    {
+      "file": "rtl/ocr/digit_component_features.v",
+      "change": "Distinguish a tilted 7 from a spurious upper hole"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reference_shape": "circle",
+  "reference_radius_mm": 25,
+  "reported_radius_px": 444,
+  "mm_per_pixel_numerator": 25,
+  "mm_per_pixel_denominator": 444,
+  "mm_per_pixel": 0.05630630630630631,
+  "display_decimal_places": 1,
+  "area_unit": "mm^2",
+  "length_unit": "mm",
+  "pi_rational": [
+    355,
+    113
+  ],
+  "validity": "same camera position, imaging distance and measurement plane as calibration",
+  "precision_note": "One decimal place is display resolution, not guaranteed physical accuracy"
+}

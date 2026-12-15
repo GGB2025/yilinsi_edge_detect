@@ -1,0 +1,69 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_ocr_edge_fix_20261118.bit",
+      "sha256": "107A6DBE8C0B79C201EC0040CFDE5D5C5F4BF72618DD8505FDC9675CE837D330",
+      "bytes": 3208005
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_ocr_edge_fix_20261118.hex",
+      "sha256": "4269503B111A52DC52260506680F329186A223CCFCE42608FF3DA04B1EA532D1",
+      "bytes": 3208065
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_ocr_edge_fix_20261118",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.904
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.889
+      ]
+    ],
+    "hold_min_ns": 0.023,
+    "timing_report_sha256": "376912CFEF717CF472D8D216B2A511345BF4D87ECFD494408D57D990D785D7AB",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      60674,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      53,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "source_changes": [
+    {
+      "file": "rtl/edge/tile12_threshold.v",
+      "change": "Increase noise-dependent threshold without changing shadow increment or pixel latency"
+    },
+    {
+      "file": "rtl/ocr/digit_regions.v",
+      "change": "Preserve singleton diagonal seeds and short wide caps; join vertically split full glyphs; reject extremely slender scratches; register result acceptance before writing boxes"
+    },
+    {
+      "file": "rtl/ocr/digit_component_features.v",
+      "change": "Check top cap before narrow-stem digit one rule"
+    }
+  ],
+  "rtl_regressions": [
+    "final_ocr",
+    "field_edge",
+    "connected",
+    "field_arc",
+    "final_raster"
+  ]
+}

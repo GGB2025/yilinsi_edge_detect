@@ -1,0 +1,1 @@
+Training uses MNIST (Yann LeCun,Corinna Cortes),CC BY-SA3.0. https://keras.io/api/datasets/mnist/ ; model prototype and derived training resources retain CC BY-SA3.0. Synthetic internal font samples are generated from local Windows fonts; font files are not redistributed. Offline metrics do not establish camera recognition accuracy.

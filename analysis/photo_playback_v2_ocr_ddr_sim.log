@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Nov  1 20:29:57 2026
+# Process ID: 33896
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/photo_playback_v2_ocr_ddr_sim.log -mode tcl -source {xsim.dir/photo_playback_v2_ocr_ddr/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/photo_playback_v2_ocr_ddr_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/photo_playback_v2_ocr_ddr/xsim_script.tcl
+# xsim {photo_playback_v2_ocr_ddr} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS integrated12x12 DDR: 6624 exact tile bytes/96 four-corner same-frame queries; raw+metadata joint commit, failed tile B invalidates native frame/recovery; video DDR: 953856 native camera bytes, 107136 exact recorded bytes, 19505664 exact HDMI-canvas bytes,30 timestamped samples; concurrent camera+display+copy arbitration, OCR explicit seeks0/29/reject30,retired native snapshots/source leases, isolated tile statistics, photos, pause/compare/resume, metadata error rejection
+$finish called at time : 40127490 ns : File "C:/Users/27047/Desktop/ED/tb/tb_ocr_ddr.v" Line 157
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:28 . Memory (MB): peak = 218.367 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 20:32:31 2026...

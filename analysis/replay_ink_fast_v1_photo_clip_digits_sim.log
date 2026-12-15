@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 19:31:13 2026
+# Process ID: 28448
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/replay_ink_fast_v1_photo_clip_digits_sim.log -mode tcl -source {xsim.dir/replay_ink_fast_v1_photo_clip_digits/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/replay_ink_fast_v1_photo_clip_digits_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/replay_ink_fast_v1_photo_clip_digits/xsim_script.tcl
+# xsim {replay_ink_fast_v1_photo_clip_digits} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS photographed-template replay OCR:real8-digit/two-row image,cropped canvas,region boxes,shared RAM zoning,quantized MLP,confidence,quality tie selects frame1,re-seek,HDMI index/result agreement,cancel;display frames43
+$finish called at time : 28217190 ns : File "C:/Users/27047/Desktop/ED/tb/tb_photo_clip_digits.v" Line 30
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:13 . Memory (MB): peak = 218.727 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 19:31:32 2026...

@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 19:36:13 2026
+# Process ID: 19076
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/replay_native_equiv_v1_photo_match_sim.log -mode tcl -source {xsim.dir/replay_native_equiv_v1_photo_match/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/replay_native_equiv_v1_photo_match_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/replay_native_equiv_v1_photo_match/xsim_script.tcl
+# xsim {replay_native_equiv_v1_photo_match} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS photo template classifier: 96 photographed 0-9/three-angle/thickness/missing-cell cases, empty rejected, incomplete nonblank closest accepted
+$finish called at time : 4077200 ns : File "C:/Users/27047/Desktop/ED/tb/tb_photo_match.v" Line 28
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 19:36:19 2026...

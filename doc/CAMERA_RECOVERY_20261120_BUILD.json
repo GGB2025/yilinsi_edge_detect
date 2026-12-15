@@ -1,0 +1,66 @@
+{
+  "source_changes": [
+    "rtl/edge/video_startup.v",
+    "rtl/ti60f225_oob_top.v",
+    "rtl/cam_i2c_ctrl/i2c/i2c_master_reg_rom.v",
+    "rtl/frame_buffer/frame_buffer.v",
+    "rtl/frame_buffer/vid_rx_align_v1.v",
+    "rtl/frame_buffer/frame_info_det.v",
+    "constr/j7_menu.sdc"
+  ],
+  "tests": [
+    "camera_retry",
+    "camera_geometry",
+    "camera_rom",
+    "camera_startup",
+    "replay_startup_cdc",
+    "clip_playback",
+    "digit_multi_raster"
+  ],
+  "timing": {
+    "build_directory": "outflow_camera_recovery_20261120",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.906
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.976
+      ]
+    ],
+    "hold_min_ns": 0.027,
+    "timing_report_sha256": "8B167DBA92FF413D72CCABBFC20EEAFE996543B0D1E3457FE3EF0CCBE23A82D7",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      59517,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      54,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_camera_recovery_20261120.bit",
+      "sha256": "76FD3E149C250C68A8418B1441CFB87CB6BE5B04C1F02B39F4BD1CD61BDC4CED",
+      "bytes": 3144165
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_camera_recovery_20261120.hex",
+      "sha256": "CB0CC8EED96D17FCBD2B5C5DE778596744AD91A08B24EAA638B55FE6168C92C1",
+      "bytes": 3144225
+    }
+  }
+}

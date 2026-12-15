@@ -1,0 +1,64 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_digit_largest_20261119.bit",
+      "sha256": "B921EA0397D313875A0390C3D3DB668C44B1909FD1ED0A3A8B5B061E4A06563E",
+      "bytes": 3105852
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_digit_largest_20261119.hex",
+      "sha256": "DC12ED6DCA782CF053608B607C6EA68E806E5626653CF358E000760D4FD5CF92",
+      "bytes": 3105912
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_digit_largest_20261119",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.822
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -1.315
+      ]
+    ],
+    "hold_min_ns": 0.026,
+    "timing_report_sha256": "CD7E49AAFC32C7E58B4A0666BA3FA00990FC097119EF610D0775C25570389FDB",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      57804,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      53,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "rtl_regressions": [
+    "digit_root",
+    "digit_overflow",
+    "digit_split",
+    "digit_scan",
+    "ocr_box"
+  ],
+  "source_changes": [
+    "rtl/edge/demo_edge_video.v",
+    "rtl/edge/regional_edge_video.v",
+    "rtl/ocr/clip_digit_scanner.v",
+    "rtl/ocr/digit_regions.v",
+    "rtl/ocr/digit_scan_control.v",
+    "rtl/shape/shape_box_overlay.v",
+    "rtl/ti60f225_oob_top.v"
+  ]
+}

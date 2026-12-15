@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Nov 18 23:07:50 2026
+# Process ID: 4620
+# Current directory: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/arc_sim
+# Command line: xsim.exe -log ../field_arc.log -mode tcl -source {xsim.dir/field_arc/xsim_script.tcl}
+# Log file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/arc_sim/../field_arc.log
+# Journal file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/arc_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/field_arc/xsim_script.tcl
+# xsim {field_arc} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+covered upper arc columns old=69 new=69 stray edge pixels old=124 new=124
+PASS complete Canny pipeline preserves the low-contrast arc with aligned coordinates
+$finish called at time : 711440 ns : File "C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/field_arc_tb.sv" Line 61
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:58 . Memory (MB): peak = 219.250 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Nov 18 23:10:51 2026...

@@ -1,0 +1,73 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_ocr_edge_fix_20261116.bit",
+      "sha256": "9A0336CB4C462A7950A6D6129CBF94BDEB8965EB998C25B7515ACD3A68B8F858",
+      "bytes": 3199749
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_ocr_edge_fix_20261116.hex",
+      "sha256": "276AEE3388D3B372EACE5EBBEC703612042C3A6655D95399F2BEEB467C38F03F",
+      "bytes": 3199809
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_ocr_edge_fix_20261116",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.903
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.831
+      ]
+    ],
+    "hold_min_ns": 0.015,
+    "timing_report_sha256": "5A15F7F53F5DF70422ED836C7AEF2DC8729A1F976CAA14CF82BE2180E513A7AC",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      60602,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      53,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "source_changes": [
+    {
+      "file": "rtl/edge/tile12_threshold.v",
+      "change": "Raise strong seed threshold locally while preserving weak edges for hysteresis"
+    },
+    {
+      "file": "rtl/edge/shape_foreground_pipeline.v",
+      "change": "Use local contrast for OCR, with an equivalent rolling black-hat implementation"
+    },
+    {
+      "file": "rtl/ocr/digit_regions.v",
+      "change": "Join nearby or contained broken strokes before classification"
+    },
+    {
+      "file": "rtl/ocr/digit_component_features.v",
+      "change": "Check crossbar and descending stem before single-loop classification"
+    }
+  ],
+  "rtl_regressions": [
+    "field_ocr",
+    "field_edge",
+    "field_foreground",
+    "field_arc",
+    "field_raster"
+  ]
+}

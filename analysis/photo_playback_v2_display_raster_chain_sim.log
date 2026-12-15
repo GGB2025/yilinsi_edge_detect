@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Nov  1 20:32:38 2026
+# Process ID: 34264
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/photo_playback_v2_display_raster_chain_sim.log -mode tcl -source {xsim.dir/photo_playback_v2_display_raster_chain/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/photo_playback_v2_display_raster_chain_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/photo_playback_v2_display_raster_chain/xsim_script.tcl
+# xsim {photo_playback_v2_display_raster_chain} -testplusarg MEM_GAP+3 -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS full1080p DDR-unpack-raster: 2073600 exact pixels; MEM_GAP=3; no underflow
+$finish called at time : 16782201923 ps : File "C:/Users/27047/Desktop/ED/tb/tb_display_raster_chain.v" Line 98
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:33 . Memory (MB): peak = 219.797 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov  1 20:34:18 2026...

@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Fri Nov 13 21:19:53 2026
+# Process ID: 35660
+# Current directory: C:/Users/27047/Desktop/ED/analysis/shape_sim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/vision_shape/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/shape_sim/xsim.log
+# Journal file: C:/Users/27047/Desktop/ED/analysis/shape_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/vision_shape/xsim_script.tcl
+# xsim {vision_shape} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+tilt=          0 status=4 length= 288 width= 152
+tilt=          1 status=4 length= 279 width= 143
+PASS axis-aligned and rotated rectangle fitting
+$finish called at time : 2566750 ns : File "C:/Users/27047/Desktop/ED/analysis/vision_shape_tb.sv" Line 37
+exit
+INFO: [Common 17-206] Exiting xsim at Fri Nov 13 21:19:57 2026...

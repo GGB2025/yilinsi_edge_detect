@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 19:27:14 2026
+# Process ID: 17180
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/replay_gray_after_v1_replay_gray_digits_sim.log -mode tcl -source {xsim.dir/replay_gray_after_v1_replay_gray_digits/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/replay_gray_after_v1_replay_gray_digits_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/replay_gray_after_v1_replay_gray_digits/xsim_script.tcl
+# xsim {replay_gray_after_v1_replay_gray_digits} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+GRAY_REGIONS count10 overflow0
+GRAY_DIGIT 1=0
+GRAY_DIGIT 2=1
+GRAY_DIGIT 3=2
+GRAY_DIGIT 4=3
+GRAY_DIGIT 5=4
+GRAY_DIGIT 6=5
+GRAY_DIGIT 7=6
+GRAY_DIGIT 8=7
+GRAY_DIGIT 9=8
+GRAY_DIGIT 10=9
+PASS real replay gray input: half-resolution ten photographed digits, low-contrast anti-aliased strokes, black1920-layout-style border, actual background/local ink/regions/features/templates, result0123456789
+$finish called at time : 73387140 ns : File "C:/Users/27047/Desktop/ED/tb/tb_replay_gray_digits.v" Line 40
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:27 . Memory (MB): peak = 219.418 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 19:29:46 2026...

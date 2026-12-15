@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/rtl/shape/shape_box_overlay.v" into library recognition_boxes_v5
+INFO: [VRFC 10-311] analyzing module shape_box_overlay
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_motion_single_box.v" into library recognition_boxes_v5
+INFO: [VRFC 10-311] analyzing module tb_motion_single_box
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/27047/Desktop/ED/tb/tb_shape_box_overlay.v" into library recognition_boxes_v5
+INFO: [VRFC 10-311] analyzing module tb_shape_box_overlay

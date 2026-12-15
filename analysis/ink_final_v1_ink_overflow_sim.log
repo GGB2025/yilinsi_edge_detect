@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 16:34:30 2026
+# Process ID: 16064
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/ink_final_v1_ink_overflow_sim.log -mode tcl -source {xsim.dir/ink_final_v1_ink_overflow/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/ink_final_v1_ink_overflow_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/ink_final_v1_ink_overflow/xsim_script.tcl
+# xsim {ink_final_v1_ink_overflow} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS background overflow retains ten valid photo digits instead of blanking NUM; strict legacy rejection preserved
+$finish called at time : 4010 ns : File "C:/Users/27047/Desktop/ED/tb/tb_ink_overflow.v" Line 19
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 16:34:37 2026...

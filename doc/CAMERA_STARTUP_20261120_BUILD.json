@@ -1,0 +1,78 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_camera_startup_20261120.bit",
+      "sha256": "4A5D884AA011295AF69D266188D013B4CE58DAA9BFD303E00EEF91556F7CD1B8",
+      "bytes": 3130584
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_camera_startup_20261120.hex",
+      "sha256": "AF1E024680948B3D540EBD2EF34ECE77BD8FDE3D11C5A61E31413DB166974CEA",
+      "bytes": 3130644
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_camera_startup_20261120",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.877
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -1.034
+      ]
+    ],
+    "hold_min_ns": 0.026,
+    "timing_report_sha256": "5F58AC6E6F8173E638006FF9DD5B48C7FE5D67A2B0C3CA7C0BC0AD49CD371592",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      59207,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      54,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "rtl_regressions": [
+    "camera_startup",
+    "camera_menu",
+    "digit_multi_raster",
+    "digit_split",
+    "replay_startup_cdc",
+    "clip_playback"
+  ],
+  "source_changes": [
+    "rtl/edge/video_startup.v",
+    "rtl/edge/demo_edge_video.v",
+    "rtl/edge/regional_edge_video.v",
+    "rtl/ocr/camera_digit_scanner.v",
+    "rtl/ocr/digit_mailbox.v",
+    "rtl/ocr/digit_scan_control.v",
+    "rtl/menu/menu_control.v",
+    "rtl/menu/menu_video.v",
+    "rtl/menu/menu_text.vh",
+    "rtl/frame_buffer/frame_buffer.v",
+    "rtl/frame_buffer/ddr_buffer.v",
+    "rtl/frame_buffer/clip_controller.v",
+    "rtl/ti60f225_oob_top.v",
+    "rtl/frame_buffer/replay_command_cdc.v",
+    "constr/j7_menu.sdc"
+  ],
+  "archived_sources": [
+    "rtl/ocr/clip_digit_scanner.v",
+    "rtl/ocr/digit_frame_quality.v",
+    "rtl/ocr/ocr_clip_bridge.v"
+  ]
+}

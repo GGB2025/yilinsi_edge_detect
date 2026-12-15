@@ -1,0 +1,24 @@
+{
+  "prototype": true,
+  "architecture": [
+    64,
+    24,
+    10
+  ],
+  "inputs": "tight ink bbox,8x8 area occupancy,4-bit",
+  "weights_bits": 4,
+  "activation_bits": 8,
+  "hidden_shift": 2,
+  "margin_threshold": 462,
+  "validation_accuracy": 0.9686842105263158,
+  "mnist_test_accuracy": 0.9531,
+  "mnist_accepted_accuracy": 0.9958760143674338,
+  "mnist_accepted_fraction": 0.7517,
+  "font_validation_accuracy": 0.9975,
+  "hardware_validated": false,
+  "limits": [
+    "Only single separated upright digits per detected component; multiple components scanned separately",
+    "Touching/cursive digits, occlusion, camera domain shift may fail",
+    "Dataset metrics are not real camera accuracy; reject uncertain frame"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "baseline": "doc/INK_OCR_BUILD.json",
+  "failed_log": "analysis/replay_gray_before_v1_replay_gray_digits_sim.log",
+  "failed_log_sha256": "EDCAD6D6C38FCC2D387528FD95FBA051D39863D217FA4FCFDBF3EA707C60BA33",
+  "fixture": "tb/replay_low_contrast_gray.mem",
+  "fixture_sha256": "FAB944C8ECB019A9E4F01DB21EB8F758A24D752F9812775011893225E6B48FAB",
+  "before": "No ink and no classifier invocation on diluted pen strokes",
+  "after": "Same gray raster yields all ten digits0123456789",
+  "scope": "Controlled simulation reproduction; hardware input has not been captured"
+}

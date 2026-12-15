@@ -1,0 +1,1327 @@
+{
+    "debug_cores": [
+        {
+            "name": "la0",
+            "type": "la",
+            "uuid": "74f9c3c6d1a24c14987c8dfc0ecc86c9",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 2048,
+            "input_pipeline": 1,
+            "probes": [
+                {
+                    "name": "cal_done",
+                    "width": 1,
+                    "probe_type": 1
+                }
+            ]
+        },
+        {
+            "name": "la1",
+            "type": "la",
+            "uuid": "07d0204ca06040aa887de716eeffbebf",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 2048,
+            "input_pipeline": 1,
+            "probes": [
+                {
+                    "name": "cam_d2_HS_IN",
+                    "width": 8,
+                    "probe_type": 1
+                },
+                {
+                    "name": "cam_d1_HS_IN",
+                    "width": 8,
+                    "probe_type": 1
+                },
+                {
+                    "name": "cam_d0_HS_IN",
+                    "width": 8,
+                    "probe_type": 1
+                },
+                {
+                    "name": "cam_d3_HS_IN",
+                    "width": 8,
+                    "probe_type": 1
+                }
+            ]
+        },
+        {
+            "name": "la2",
+            "type": "la",
+            "uuid": "c7c10abf64f14a8bb67d843965c1cc82",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 2048,
+            "input_pipeline": 1,
+            "probes": [
+                {
+                    "name": "w_mipi_rx_vs",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "w_mipi_rx_data",
+                    "width": 64,
+                    "probe_type": 1
+                },
+                {
+                    "name": "w_mipi_rx_hs",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "w_mipi_rx_de",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/i_vs",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/i_de",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/vin",
+                    "width": 32,
+                    "probe_type": 1
+                }
+            ]
+        },
+        {
+            "name": "la3",
+            "type": "la",
+            "uuid": "265bb21baa644e8390322cc105102b0d",
+            "trigin_en": false,
+            "trigout_en": false,
+            "auto_inserted": true,
+            "capture_control": false,
+            "data_depth": 2048,
+            "input_pipeline": 1,
+            "probes": [
+                {
+                    "name": "checker0/o_de",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/o_hs",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/o_vs",
+                    "width": 1,
+                    "probe_type": 1
+                },
+                {
+                    "name": "checker0/vout",
+                    "width": 16,
+                    "probe_type": 1
+                }
+            ]
+        }
+    ],
+    "connections": [
+        {
+            "command": "add_ports",
+            "id": 1,
+            "args": {
+                "netlist": "ti60f225_oob_top",
+                "ports": [
+                    {
+                        "name": "jtag_inst2_CAPTURE",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_DRCK",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_RESET",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_RUNTEST",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_SEL",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_SHIFT",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_TCK",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_TDI",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_TMS",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_UPDATE",
+                        "dir": "in",
+                        "width": 1
+                    },
+                    {
+                        "name": "jtag_inst2_TDO",
+                        "dir": "out",
+                        "width": 1
+                    }
+                ]
+            }
+        },
+        {
+            "command": "instantiate",
+            "netlist": "edb_top",
+            "id": 2,
+            "instance": "edb_top_inst"
+        },
+        {
+            "command": "connect",
+            "id": 3,
+            "args": {
+                "instance": "edb_top_inst",
+                "ports": [
+                    {
+                        "name": "bscan_CAPTURE",
+                        "net": "jtag_inst2_CAPTURE"
+                    },
+                    {
+                        "name": "bscan_DRCK",
+                        "net": "jtag_inst2_DRCK"
+                    },
+                    {
+                        "name": "bscan_RESET",
+                        "net": "jtag_inst2_RESET"
+                    },
+                    {
+                        "name": "bscan_RUNTEST",
+                        "net": "jtag_inst2_RUNTEST"
+                    },
+                    {
+                        "name": "bscan_SEL",
+                        "net": "jtag_inst2_SEL"
+                    },
+                    {
+                        "name": "bscan_SHIFT",
+                        "net": "jtag_inst2_SHIFT"
+                    },
+                    {
+                        "name": "bscan_TCK",
+                        "net": "jtag_inst2_TCK"
+                    },
+                    {
+                        "name": "bscan_TDI",
+                        "net": "jtag_inst2_TDI"
+                    },
+                    {
+                        "name": "bscan_TMS",
+                        "net": "jtag_inst2_TMS"
+                    },
+                    {
+                        "name": "bscan_UPDATE",
+                        "net": "jtag_inst2_UPDATE"
+                    },
+                    {
+                        "name": "bscan_TDO",
+                        "net": "jtag_inst2_TDO"
+                    },
+                    {
+                        "name": "la0_clk",
+                        "net": "CLK_5M",
+                        "path": []
+                    },
+                    {
+                        "name": "la0_probe0",
+                        "net": "cal_done",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_clk",
+                        "net": "i_cam_ck_CLKOUT",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[0]",
+                        "net": "cam_d2_HS_IN[0]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[1]",
+                        "net": "cam_d2_HS_IN[1]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[2]",
+                        "net": "cam_d2_HS_IN[2]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[3]",
+                        "net": "cam_d2_HS_IN[3]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[4]",
+                        "net": "cam_d2_HS_IN[4]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[5]",
+                        "net": "cam_d2_HS_IN[5]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[6]",
+                        "net": "cam_d2_HS_IN[6]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe0[7]",
+                        "net": "cam_d2_HS_IN[7]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[0]",
+                        "net": "cam_d1_HS_IN[0]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[1]",
+                        "net": "cam_d1_HS_IN[1]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[2]",
+                        "net": "cam_d1_HS_IN[2]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[3]",
+                        "net": "cam_d1_HS_IN[3]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[4]",
+                        "net": "cam_d1_HS_IN[4]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[5]",
+                        "net": "cam_d1_HS_IN[5]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[6]",
+                        "net": "cam_d1_HS_IN[6]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe1[7]",
+                        "net": "cam_d1_HS_IN[7]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[0]",
+                        "net": "cam_d0_HS_IN[0]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[1]",
+                        "net": "cam_d0_HS_IN[1]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[2]",
+                        "net": "cam_d0_HS_IN[2]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[3]",
+                        "net": "cam_d0_HS_IN[3]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[4]",
+                        "net": "cam_d0_HS_IN[4]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[5]",
+                        "net": "cam_d0_HS_IN[5]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[6]",
+                        "net": "cam_d0_HS_IN[6]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe2[7]",
+                        "net": "cam_d0_HS_IN[7]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[0]",
+                        "net": "cam_d3_HS_IN[0]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[1]",
+                        "net": "cam_d3_HS_IN[1]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[2]",
+                        "net": "cam_d3_HS_IN[2]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[3]",
+                        "net": "cam_d3_HS_IN[3]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[4]",
+                        "net": "cam_d3_HS_IN[4]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[5]",
+                        "net": "cam_d3_HS_IN[5]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[6]",
+                        "net": "cam_d3_HS_IN[6]",
+                        "path": []
+                    },
+                    {
+                        "name": "la1_probe3[7]",
+                        "net": "cam_d3_HS_IN[7]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_clk",
+                        "net": "i_mipi_rx_pclk",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe0",
+                        "net": "w_mipi_rx_vs",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[0]",
+                        "net": "w_mipi_rx_data[0]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[1]",
+                        "net": "w_mipi_rx_data[1]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[2]",
+                        "net": "w_mipi_rx_data[2]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[3]",
+                        "net": "w_mipi_rx_data[3]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[4]",
+                        "net": "w_mipi_rx_data[4]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[5]",
+                        "net": "w_mipi_rx_data[5]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[6]",
+                        "net": "w_mipi_rx_data[6]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[7]",
+                        "net": "w_mipi_rx_data[7]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[8]",
+                        "net": "w_mipi_rx_data[8]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[9]",
+                        "net": "w_mipi_rx_data[9]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[10]",
+                        "net": "w_mipi_rx_data[10]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[11]",
+                        "net": "w_mipi_rx_data[11]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[12]",
+                        "net": "w_mipi_rx_data[12]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[13]",
+                        "net": "w_mipi_rx_data[13]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[14]",
+                        "net": "w_mipi_rx_data[14]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[15]",
+                        "net": "w_mipi_rx_data[15]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[16]",
+                        "net": "w_mipi_rx_data[16]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[17]",
+                        "net": "w_mipi_rx_data[17]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[18]",
+                        "net": "w_mipi_rx_data[18]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[19]",
+                        "net": "w_mipi_rx_data[19]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[20]",
+                        "net": "w_mipi_rx_data[20]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[21]",
+                        "net": "w_mipi_rx_data[21]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[22]",
+                        "net": "w_mipi_rx_data[22]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[23]",
+                        "net": "w_mipi_rx_data[23]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[24]",
+                        "net": "w_mipi_rx_data[24]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[25]",
+                        "net": "w_mipi_rx_data[25]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[26]",
+                        "net": "w_mipi_rx_data[26]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[27]",
+                        "net": "w_mipi_rx_data[27]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[28]",
+                        "net": "w_mipi_rx_data[28]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[29]",
+                        "net": "w_mipi_rx_data[29]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[30]",
+                        "net": "w_mipi_rx_data[30]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[31]",
+                        "net": "w_mipi_rx_data[31]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[32]",
+                        "net": "w_mipi_rx_data[32]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[33]",
+                        "net": "w_mipi_rx_data[33]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[34]",
+                        "net": "w_mipi_rx_data[34]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[35]",
+                        "net": "w_mipi_rx_data[35]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[36]",
+                        "net": "w_mipi_rx_data[36]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[37]",
+                        "net": "w_mipi_rx_data[37]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[38]",
+                        "net": "w_mipi_rx_data[38]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[39]",
+                        "net": "w_mipi_rx_data[39]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[40]",
+                        "net": "w_mipi_rx_data[40]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[41]",
+                        "net": "w_mipi_rx_data[41]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[42]",
+                        "net": "w_mipi_rx_data[42]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[43]",
+                        "net": "w_mipi_rx_data[43]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[44]",
+                        "net": "w_mipi_rx_data[44]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[45]",
+                        "net": "w_mipi_rx_data[45]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[46]",
+                        "net": "w_mipi_rx_data[46]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[47]",
+                        "net": "w_mipi_rx_data[47]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[48]",
+                        "net": "w_mipi_rx_data[48]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[49]",
+                        "net": "w_mipi_rx_data[49]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[50]",
+                        "net": "w_mipi_rx_data[50]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[51]",
+                        "net": "w_mipi_rx_data[51]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[52]",
+                        "net": "w_mipi_rx_data[52]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[53]",
+                        "net": "w_mipi_rx_data[53]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[54]",
+                        "net": "w_mipi_rx_data[54]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[55]",
+                        "net": "w_mipi_rx_data[55]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[56]",
+                        "net": "w_mipi_rx_data[56]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[57]",
+                        "net": "w_mipi_rx_data[57]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[58]",
+                        "net": "w_mipi_rx_data[58]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[59]",
+                        "net": "w_mipi_rx_data[59]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[60]",
+                        "net": "w_mipi_rx_data[60]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[61]",
+                        "net": "w_mipi_rx_data[61]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[62]",
+                        "net": "w_mipi_rx_data[62]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe1[63]",
+                        "net": "w_mipi_rx_data[63]",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe2",
+                        "net": "w_mipi_rx_hs",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe3",
+                        "net": "w_mipi_rx_de",
+                        "path": []
+                    },
+                    {
+                        "name": "la2_probe4",
+                        "net": "i_vs",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe5",
+                        "net": "i_de",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[0]",
+                        "net": "vin[0]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[1]",
+                        "net": "vin[1]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[2]",
+                        "net": "vin[2]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[3]",
+                        "net": "vin[3]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[4]",
+                        "net": "vin[4]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[5]",
+                        "net": "vin[5]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[6]",
+                        "net": "vin[6]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[7]",
+                        "net": "vin[7]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[8]",
+                        "net": "vin[8]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[9]",
+                        "net": "vin[9]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[10]",
+                        "net": "vin[10]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[11]",
+                        "net": "vin[11]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[12]",
+                        "net": "vin[12]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[13]",
+                        "net": "vin[13]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[14]",
+                        "net": "vin[14]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[15]",
+                        "net": "vin[15]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[16]",
+                        "net": "vin[16]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[17]",
+                        "net": "vin[17]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[18]",
+                        "net": "vin[18]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[19]",
+                        "net": "vin[19]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[20]",
+                        "net": "vin[20]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[21]",
+                        "net": "vin[21]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[22]",
+                        "net": "vin[22]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[23]",
+                        "net": "vin[23]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[24]",
+                        "net": "vin[24]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[25]",
+                        "net": "vin[25]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[26]",
+                        "net": "vin[26]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[27]",
+                        "net": "vin[27]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[28]",
+                        "net": "vin[28]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[29]",
+                        "net": "vin[29]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[30]",
+                        "net": "vin[30]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la2_probe6[31]",
+                        "net": "vin[31]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_clk",
+                        "net": "vid_clk_dvi2",
+                        "path": []
+                    },
+                    {
+                        "name": "la3_probe0",
+                        "net": "o_de",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe1",
+                        "net": "o_hs",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe2",
+                        "net": "o_vs",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[0]",
+                        "net": "vout[0]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[1]",
+                        "net": "vout[1]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[2]",
+                        "net": "vout[2]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[3]",
+                        "net": "vout[3]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[4]",
+                        "net": "vout[4]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[5]",
+                        "net": "vout[5]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[6]",
+                        "net": "vout[6]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[7]",
+                        "net": "vout[7]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[8]",
+                        "net": "vout[8]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[9]",
+                        "net": "vout[9]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[10]",
+                        "net": "vout[10]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[11]",
+                        "net": "vout[11]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[12]",
+                        "net": "vout[12]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[13]",
+                        "net": "vout[13]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[14]",
+                        "net": "vout[14]",
+                        "path": [
+                            "checker0"
+                        ]
+                    },
+                    {
+                        "name": "la3_probe3[15]",
+                        "net": "vout[15]",
+                        "path": [
+                            "checker0"
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "vdbs": [
+        {
+            "file": "debug_top.post.vdb",
+            "instance": "edb_top_inst"
+        }
+    ],
+    "session": {
+        "wizard": {
+            "data_depth": 2048,
+            "capture_control": false,
+            "selected_nets": [
+                {
+                    "name": "cal_done",
+                    "width": 1,
+                    "clk_domain": "CLK_5M",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": []
+                },
+                {
+                    "name": "cam_d2_HS_IN",
+                    "width": 8,
+                    "clk_domain": "i_cam_ck_CLKOUT",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [],
+                    "net_idx_left": 7,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "cam_d1_HS_IN",
+                    "width": 8,
+                    "clk_domain": "i_cam_ck_CLKOUT",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [],
+                    "net_idx_left": 7,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "cam_d0_HS_IN",
+                    "width": 8,
+                    "clk_domain": "i_cam_ck_CLKOUT",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [],
+                    "net_idx_left": 7,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "cam_d3_HS_IN",
+                    "width": 8,
+                    "clk_domain": "i_cam_ck_CLKOUT",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [],
+                    "net_idx_left": 7,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "w_mipi_rx_vs",
+                    "width": 1,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": []
+                },
+                {
+                    "name": "w_mipi_rx_data",
+                    "width": 64,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [],
+                    "net_idx_left": 63,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "w_mipi_rx_hs",
+                    "width": 1,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": []
+                },
+                {
+                    "name": "w_mipi_rx_de",
+                    "width": 1,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": []
+                },
+                {
+                    "name": "i_vs",
+                    "width": 1,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ]
+                },
+                {
+                    "name": "i_de",
+                    "width": 1,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ]
+                },
+                {
+                    "name": "vin",
+                    "width": 32,
+                    "clk_domain": "i_mipi_rx_pclk",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ],
+                    "net_idx_left": 31,
+                    "net_idx_right": 0
+                },
+                {
+                    "name": "o_de",
+                    "width": 1,
+                    "clk_domain": "vid_clk_dvi2",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ]
+                },
+                {
+                    "name": "o_hs",
+                    "width": 1,
+                    "clk_domain": "vid_clk_dvi2",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ]
+                },
+                {
+                    "name": "o_vs",
+                    "width": 1,
+                    "clk_domain": "vid_clk_dvi2",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ]
+                },
+                {
+                    "name": "vout",
+                    "width": 16,
+                    "clk_domain": "vid_clk_dvi2",
+                    "selected_probe_type": "DATA AND TRIGGER",
+                    "child": [],
+                    "path": [
+                        "checker0"
+                    ],
+                    "net_idx_left": 15,
+                    "net_idx_right": 0
+                }
+            ],
+            "top_module": "ti60f225_oob_top",
+            "db_checksum": "ba5fce12098a2c03e7bae2e9a172d1842464edfca8e284870b3519e987537970",
+            "src": "elaborate",
+            "jtag_user": "USER2",
+            "input_pipeline": 1
+        }
+    }
+}

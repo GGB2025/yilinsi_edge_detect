@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Nov 18 23:42:00 2026
+# Process ID: 3144
+# Current directory: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/connected_sim
+# Command line: xsim.exe -log ../connected.log -mode tcl -source {xsim.dir/connected/xsim_script.tcl}
+# Log file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/connected_sim/../connected.log
+# Journal file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/connected_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/connected/xsim_script.tcl
+# xsim {connected} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+count= 3 overflow=0 boxes=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx1e4104c918f1e4100940f41e61044605a
+PASS one-pixel connected stroke, large broken 3, independent 1, scratch rejection
+$finish called at time : 2669460 ns : File "C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_repair_20261118/analysis/connected_tb.sv" Line 33
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Nov 18 23:42:04 2026...

@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 19:30:52 2026
+# Process ID: 7252
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/replay_ink_fast_v1_photo_native_digits_sim.log -mode tcl -source {xsim.dir/replay_ink_fast_v1_photo_native_digits/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/replay_ink_fast_v1_photo_native_digits_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/replay_ink_fast_v1_photo_native_digits/xsim_script.tcl
+# xsim {replay_ink_fast_v1_photo_native_digits} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PHOTO_RESULT index0 digit0 box0780301700c features01766950093000484700000891000007b00000069100001a6600009306645640
+PHOTO_RESULT index1 digit1 box0820302e859 features050ff0f3090ff0900f0ff000090ff000050ff000000ff0b0000ff0f0000df0d0
+PHOTO_RESULT index2 digit2 box05c030640a6 featuresa98989ba0000083000028200000a000000450000006302300046003600098771
+PHOTO_RESULT index3 digit3 box082030890f3 features0001599a0287200666100000c1000000297889b00029520000b1000000486885
+PHOTO_RESULT index4 digit4 box1361981680c features0008300000073000000610008759566814060008000900820007082000004500
+PHOTO_RESULT index5 digit5 box1361983c059 features0017869401a2000b091000036600000078000075028568c16642256002234830
+PHOTO_RESULT index6 digit6 box136198638a6 features002888920870001884000009c302457a05554047000001a100002b2000168100
+PHOTO_RESULT index7 digit7 box136198848f3 features002f0000000d0000000d00000058000000b10000039000000a10000069456655
+PASS photographed-template native OCR:real8-digit/two-row image outside clip ROI, full-image region boxes, shared RAM/classifier, stable-source wait, no recorded-clip seek or modification, cancel;display frames25
+$finish called at time : 16405410 ns : File "C:/Users/27047/Desktop/ED/tb/tb_photo_native_digits.v" Line 32
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 218.066 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 19:31:05 2026...

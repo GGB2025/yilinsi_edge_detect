@@ -1,0 +1,62 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_digit_multi_20261119.bit",
+      "sha256": "E12A2C7FC2AE2B483ED8EC8FA51162B4CBF0595268CD4A896C642EED03EEDE3F",
+      "bytes": 3167325
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_digit_multi_20261119.hex",
+      "sha256": "5E9774CF0DE6D78F0BA7B3AA5986BBC48330AC95198D39F1064380419D643006",
+      "bytes": 3167385
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_digit_multi_20261119",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.825
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -1.078
+      ]
+    ],
+    "hold_min_ns": 0.019,
+    "timing_report_sha256": "42994A8062F84B8493082793A2E9F048C72D7FAFB19FB84AE12F30B0B986EDE3",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      60449,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      55,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "rtl_regressions": [
+    "field_digit_rules",
+    "digit_root",
+    "digit_overflow",
+    "digit_split",
+    "digit_multi_raster",
+    "digit_hdmi_osd",
+    "ocr_box"
+  ],
+  "source_changes": [
+    "rtl/ocr/digit_regions.v",
+    "rtl/ocr/digit_scan_control.v",
+    "rtl/ocr/clip_digit_scanner.v"
+  ]
+}

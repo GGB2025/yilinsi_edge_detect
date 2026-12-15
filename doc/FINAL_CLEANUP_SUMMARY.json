@@ -1,0 +1,15 @@
+{
+  "cleaned_at": "2026-11-02T22:37:33.827371+08:00",
+  "archive_directory": "C:\\Users\\27047\\Desktop\\ED_无关文件归档_20261102_223733",
+  "moved_files": 173,
+  "moved_bytes": 546222665,
+  "retained_locked_files": [],
+  "permanent_deletions": false,
+  "builds_run": false,
+  "tests_run": false,
+  "kept_artifacts": [
+    "ti60f225_oob_J7_J34_replay_ink_20261102.bit",
+    "ti60f225_oob_J7_J34_replay_ink_20261102.hex"
+  ],
+  "compiled_artifacts_match_current_source": false
+}

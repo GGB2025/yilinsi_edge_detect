@@ -1,0 +1,94 @@
+{
+  "source_changes": [
+    "rtl/ocr/digit_component_features.v"
+  ],
+  "tests": [
+    "field_digit_rules",
+    "extended_235",
+    "digit_multi_raster"
+  ],
+  "regression": {
+    "target_digits": {
+      "samples": 251,
+      "original_correct": 228,
+      "updated_correct": 230
+    },
+    "display_photo_crops": {
+      "samples": 48,
+      "original_correct": 44,
+      "updated_correct": 44
+    },
+    "other_digits": {
+      "samples": 494,
+      "original_correct": 454,
+      "updated_correct": 454
+    },
+    "by_digit": {
+      "2": {
+        "samples": 87,
+        "original_correct": 78,
+        "updated_correct": 80
+      },
+      "3": {
+        "samples": 98,
+        "original_correct": 93,
+        "updated_correct": 93
+      },
+      "5": {
+        "samples": 66,
+        "original_correct": 57,
+        "updated_correct": 57
+      }
+    },
+    "within_235_confusions": {
+      "original": 4,
+      "updated": 2
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_digit_openings_20261120",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.82
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.848
+      ]
+    ],
+    "hold_min_ns": 0.026,
+    "timing_report_sha256": "0E0F8573E445D9BCD3738AD97A1722EC428DF559D67F54DAEA18832E6D4D641D",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      59634,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      54,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_digit_openings_20261120.bit",
+      "sha256": "ABFC6B13EE03119A8B1042BAB2B023E52B1DC4359F73EA35A55C72E34F258B6C",
+      "bytes": 3140433
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_digit_openings_20261120.hex",
+      "sha256": "8EE47B8F40261A66C830CBEF52C12D5D3C9DE0ABE932E6B1D48E018897BF596F",
+      "bytes": 3140493
+    }
+  }
+}

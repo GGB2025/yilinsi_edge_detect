@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 16 14:54:48 2026
+# Process ID: 32572
+# Current directory: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/fg_sim
+# Command line: xsim.exe -log ../field_foreground.log -mode tcl -source {xsim.dir/field_foreground/xsim_script.tcl}
+# Log file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/fg_sim/../field_foreground.log
+# Journal file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/fg_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/field_foreground/xsim_script.tcl
+# xsim {field_foreground} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS shape foreground matches the previous bitstream RTL on 184704 samples
+$finish called at time : 2429410 ns : File "C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/field_foreground_tb.sv" Line 41
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:19 . Memory (MB): peak = 218.738 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 16 14:55:12 2026...

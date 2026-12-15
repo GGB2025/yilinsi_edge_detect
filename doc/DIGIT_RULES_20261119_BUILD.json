@@ -1,0 +1,60 @@
+{
+  "artifacts": {
+    "bit": {
+      "file": "ti60f225_oob_J7_J34_digit_rules_20261119.bit",
+      "sha256": "E182C6F3CF47AAE9D0FD51D5A357BE8CA7029FD6E58A26A5B6E3CF8D35449D6C",
+      "bytes": 3125892
+    },
+    "hex": {
+      "file": "ti60f225_oob_J7_J34_digit_rules_20261119.hex",
+      "sha256": "1292FF1D690F5DB673601921524C047E94A685BE34A7A73F933F62C2B753056B",
+      "bytes": 3125952
+    }
+  },
+  "timing": {
+    "build_directory": "outflow_digit_rules_20261119",
+    "new_setup_violations": [],
+    "existing_setup_violations": [
+      [
+        "i_mipi_tx_pclk",
+        "i_mipi_txd_sclk",
+        -0.886
+      ],
+      [
+        "CLK_5M",
+        "i_mipi_txd_sclk",
+        -0.869
+      ]
+    ],
+    "hold_min_ns": 0.015,
+    "timing_report_sha256": "659C7F956045AB6B65E3D71DD63AC42B39A74EF9D702FBF597CD082747869D7F",
+    "accepted_with_existing_MIPI_exception": true
+  },
+  "resources": {
+    "XLRs": [
+      58898,
+      60800
+    ],
+    "Memory Blocks": [
+      255,
+      256
+    ],
+    "DSP Blocks": [
+      55,
+      160
+    ]
+  },
+  "hardware_verified": false,
+  "rtl_regressions": [
+    "field_digit_rules",
+    "digit_root",
+    "digit_overflow",
+    "digit_split",
+    "digit_scan",
+    "ocr_box"
+  ],
+  "source_changes": [
+    "rtl/ocr/digit_features.v",
+    "rtl/ocr/digit_component_features.v"
+  ]
+}

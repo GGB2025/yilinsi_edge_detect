@@ -1,0 +1,62 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov 16 15:35:07 2026
+# Process ID: 31396
+# Current directory: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/field_sim
+# Command line: xsim.exe -log ../field_ocr.log -mode tcl -source {xsim.dir/field_ocr/xsim_script.tcl}
+# Log file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/field_sim/../field_ocr.log
+# Journal file: C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/field_sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/field_ocr/xsim_script.tcl
+# xsim {field_ocr} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+regions= 3 overflow=0 ink=       3134
+candidate  4 box=1e40dc4883a confidence=     185 grid=30303030ff373c38
+candidate  1 box=1de10c770ea confidence=     210 grid=5b5b5b5b5b5b5b5b
+candidate  1 box=1de10c85907 confidence=     210 grid=5b5b5b5b5b5b5b5b
+native=1 status= 2 count= 3 result=0000000114 best=  0 boxes=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx1de10c859071de10c770ea1e40dc4883a
+regions= 3 overflow=0 ink=       3208
+candidate  7 box=21a18448047 confidence=     190 grid=060c1c18306060ff
+candidate  4 box=21c178af913 confidence=     185 grid=10103030ff373e38
+candidate  1 box=2261a10aa0b confidence=     210 grid=070707070f0f2ffc
+native=1 status= 2 count= 3 result=0000000147 best=  0 boxes=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx2261a10aa0b21c178af91321a18448047
+regions= 4 overflow=1 ink=       4898
+candidate  3 box=21a1984003d confidence=     140 grid=7cc080f43e30203f
+candidate  4 box=21a178960d8 confidence=     135 grid=101813ff13de7fff
+candidate  7 box=2141bcd1970 confidence=     190 grid=6040404040c0c0ff
+candidate  0 box=1fe199269fa confidence=     230 grid=3f7161c1838386fc
+native=1 status= 2 count= 4 result=0000000743 best=  0 boxes=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx1fe199269fa2141bcd197021a178960d821a1984003d
+regions=10 overflow=0 ink=       8911
+candidate  0 box=0ee08841046 confidence=     230 grid=7e63c1c181c3c37e
+candidate  1 box=0e40885d8b4 confidence=     210 grid=fffcf8f8f87c7c7e
+candidate  2 box=0d4088b4922 confidence=     190 grid=ff0e1c303036331e
+candidate  3 box=0d8088de190 confidence=     140 grid=1f79e0c0ff3c303f
+candidate  4 box=1080891e1fe confidence=     185 grid=181818ffd3171e0c
+candidate  5 box=2122d83b046 confidence=     160 grid=3f7161c0e37ffe7e
+candidate  6 box=2142dc748b4 confidence=     210 grid=3f63c1dfff070e3c
+candidate  7 box=23e2d8a7122 confidence=     190 grid=301030307060c0ff
+candidate  8 box=2322d8df190 confidence=     220 grid=ffc3f73e3f73477e
+candidate  9 box=2722dd129fe confidence=     195 grid=7060206060ffc3fe
+native=1 status= 2 count=10 result=9876543210 best=  0 boxes=2722dd129fe2322d8df19023e2d8a71222142dc748b42122d83b0461080891e1fe0d8088de1900d4088b49220e40885d8b40ee08841046
+regions= 0 overflow=0 ink=       2654
+regions=10 overflow=0 ink=       2654
+candidate  0 box=07604420823 confidence=     230 grid=3e63c1c181c3c37e
+candidate  1 box=0720442e85a confidence=     210 grid=5554545454545455
+candidate  2 box=06a0445a091 confidence=     190 grid=ff1e1c103036331e
+candidate  3 box=06a0446e8c8 confidence=     140 grid=1f79c0c07e38203f
+candidate  4 box=0840448f0ff confidence=     185 grid=181818ff5113160c
+candidate  5 box=10816c1d823 confidence=     160 grid=1f3161c0e37ffe7e
+candidate  6 box=10a16c3a05a confidence=     210 grid=3f61c1cfff07063c
+candidate  7 box=11e16c53891 confidence=     190 grid=18181030306060ff
+candidate  8 box=11816c6f8c8 confidence=     220 grid=ffc3f73e1f73437e
+candidate  9 box=13816c890ff confidence=     195 grid=7060306066ffc3fe
+native=0 status= 2 count=10 result=9876543210 best=  1 boxes=13816c890ff11816c6f8c811e16c5389110a16c3a05a10816c1d8230840448f0ff06a0446e8c806a0445a0910720442e85a07604420823
+PASS photo-derived digit fixtures, grayscale shadow suppression, replay selection and boxes
+$finish called at time : 45246360 ns : File "C:/Users/27047/.codex/visualizations/2026/10/09/01a11fed-0547-7271-97f0-7f916f175d10/ed_ocr_repair_20261115/analysis/vision_ocr_tb.sv" Line 116
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:34 . Memory (MB): peak = 218.059 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov 16 15:37:45 2026...

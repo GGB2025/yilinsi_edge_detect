@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Nov  2 16:38:01 2026
+# Process ID: 14216
+# Current directory: C:/Users/27047/Desktop/ED
+# Command line: xsim.exe -log analysis/ink_final_v1_photo_font_sim.log -mode tcl -source {xsim.dir/ink_final_v1_photo_font/xsim_script.tcl}
+# Log file: C:/Users/27047/Desktop/ED/analysis/ink_final_v1_photo_font_sim.log
+# Journal file: C:/Users/27047/Desktop/ED\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/ink_final_v1_photo_font/xsim_script.tcl
+# xsim {ink_final_v1_photo_font} -autoloadwcfg -runall
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+run -all
+PASS MIPI recognition menu:34560 exact glyph pixels including all128 unchanged original glyphs and motion and fraction/slow/reverse menu characters, seven video rows, same2048-word physical ROM/latency, four recognition rows, native digit results, original millimeter metrics
+$finish called at time : 1064370 ns : File "C:/Users/27047/Desktop/ED/tb/tb_photo_font.v" Line 32
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Nov  2 16:38:07 2026...
